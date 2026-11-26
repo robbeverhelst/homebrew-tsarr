@@ -1,26 +1,26 @@
 class Tsarr < Formula
   desc "Type-safe TypeScript SDK and CLI for Servarr APIs"
   homepage "https://github.com/robbeverhelst/tsarr"
-  version "2.16.4"
+  version "2.16.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/robbeverhelst/tsarr/releases/download/v#{version}/tsarr-darwin-arm64"
-      sha256 "cdab9b94f1628c058a94fe9eabe46273386afdf00eb5b6efcbabddb1b30ccd0e"
+      sha256 "350282ac625cf9a97f0c1bcdbd3e5cf1e112615d52b34119c56107c6ed1375ec"
     else
       url "https://github.com/robbeverhelst/tsarr/releases/download/v#{version}/tsarr-darwin-x64"
-      sha256 "53defe5b4e5ab49e15c4a98643ded3401f94ac0637c5a82e5b51d56cd000ec8b"
+      sha256 "80e7ccb1c83f1ba794bbc194508f81f47079c249a07d2409baf8b23830837afc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/robbeverhelst/tsarr/releases/download/v#{version}/tsarr-linux-arm64"
-      sha256 "2210536f2217ff7b93217737c05a7c97d4a53903430a729eb5490477842d1658"
+      sha256 "7f2ebf832abba3acc1e8f62dad2181b98a30e3b7fa343395ab4c5455d450ccbd"
     else
       url "https://github.com/robbeverhelst/tsarr/releases/download/v#{version}/tsarr-linux-x64"
-      sha256 "586da1438672448939572085ebe4a1c852f212bfaf86a12cc30b1086631dfb3c"
+      sha256 "b9d8c1f3c5dd169ebcd89c229c2a2d83157c863ccd52fce7772ba7f2966c9df8"
     end
   end
 
